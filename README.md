@@ -1,4 +1,8 @@
 # Minecraft Stats Web UI
+> [!NOTE]
+> This repository is now archived and won't receive any further updates because I have ported it to a node js app located in this repository:
+> https://github.com/aggthelegoman/minecraft-stats-js
+> check this new repository for updates on this project
 
 A Streamlit app for browsing Minecraft server statistics stored in MariaDB.
 
