@@ -17,7 +17,7 @@ This project is designed to work with [IcyRooPaws *Minecraft-Statistics-to-MySQL
 - Helper scripts for downloading Java and Floodgate/Bedrock skins
 
 ## Live Demo
-> [!NOTE}
+> [!NOTE]
 > I will keep a demo of this older version online linked here:
 > [old_stats.gardnercraft.dedyn.io/](https://old_stats.gardnercraft.dedyn.io/)
 
