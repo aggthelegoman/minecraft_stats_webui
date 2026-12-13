@@ -6,7 +6,7 @@
 
 A Streamlit app for browsing Minecraft server statistics stored in MariaDB.
 
-This project is designed to work with [Minecraft Statistics to MySQL by RooByteNet](https://github.com/RooByteNet/Minecraft-Statistics-to-MySQL/tree/149b969df57100705fc13f70757629136c926a30). Point that plugin at a MariaDB database, then use this app to browse built-in leaderboards, inspect player stats, and run custom SQL queries.
+This project is designed to work with [IcyRooPaws *Minecraft-Statistics-to-MySQL*](https://github.com/IcyRooPaws/Minecraft-Statistics-to-MySQL). Point that plugin at a MariaDB database, then use this app to browse built-in leaderboards, inspect player stats, and run custom SQL queries.
 
 ## Features
 
@@ -17,7 +17,9 @@ This project is designed to work with [Minecraft Statistics to MySQL by RooByteN
 - Helper scripts for downloading Java and Floodgate/Bedrock skins
 
 ## Live Demo
-[stats.gardnercraft.dedyn.io/](https://old_stats.gardnercraft.dedyn.io/)
+> [!NOTE}
+> I will keep a demo of this older version online linked here:
+> [old_stats.gardnercraft.dedyn.io/](https://old_stats.gardnercraft.dedyn.io/)
 
 ## Project Structure
 
